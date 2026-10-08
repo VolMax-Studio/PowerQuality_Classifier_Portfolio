@@ -1,0 +1,25 @@
+{
+  "baseline_commit": "490ec9f7c57602c9ea78108b2393b438bb9e983b",
+  "baseline_tree": "150294894171c69af1388af985f531cfcc861379",
+  "behavior": {
+    "callbacks": false,
+    "executable": false,
+    "network_calls": false,
+    "telemetry": false
+  },
+  "canonical_url": "https://github.com/VolMax-Studio/PowerQuality_Classifier_Portfolio",
+  "default_branch_at_recording": "main",
+  "license": {
+    "detected_spdx": null,
+    "files": [],
+    "note": "This provenance record does not grant or alter license rights."
+  },
+  "owner": "VolMax-Studio",
+  "record_id": "urn:volmax:github:VolMax-Studio/PowerQuality_Classifier_Portfolio:490ec9f7c57602c9ea78108b2393b438bb9e983b",
+  "record_type": "volmax.repository-provenance",
+  "record_version": 1,
+  "recorded_at": "2026-10-08T19:24:02+00:00",
+  "repository": "VolMax-Studio/PowerQuality_Classifier_Portfolio",
+  "schema": "urn:volmax:provenance:v1",
+  "scope": "Repository identity and baseline commit only; historical tags, releases, evidence, authorship, and existing file bytes are unchanged."
+}
